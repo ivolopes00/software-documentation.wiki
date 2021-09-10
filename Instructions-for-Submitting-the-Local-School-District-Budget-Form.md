@@ -1,6 +1,6 @@
 # Instructions for Submitting the Local School District Budget Form
 
-You can use these steps to understand how to fill in properly and submit your budget form.
+You can use these steps to understand how to complete properly and submit your budget form.
 
 # Table of Contents
 [Balancing your school district budgets](#Balancing-your-school-district-budgets)
@@ -18,7 +18,7 @@ You can use these steps to understand how to fill in properly and submit your bu
 
 1. Balance your school district budgets. The “Total Revenues” need to equal the “Total Expenses".
 
-2. Fill in the columns “Prior Year” and “Current Year”. You must also fill in the Budget column.
+2. Fill out the columns “Prior Year” and “Current Year”. You must also fill in the Budget column.
 
 ## How to complete page 1 of the form
 
@@ -29,13 +29,13 @@ to increase the Capital Projects Fund balance.
 
 ## How to complete page 2 of the form
 
-5. Fill in page 2, sign it and have it notarized.
+5. Fill out page 2, sign it and have it notarized.
 
 ## How to complete page 3 and 4 of the form
 
-6. Fill in page 3 if your district has an Enterprise Fund. Otherwise, you don't need to fill in page 3.
+6. Fill out page 3 if your district has an Enterprise Fund. Otherwise, you don't need to fill out page 3.
 
-7. Fill in page 4 if your district use Capital Projects Funds or Debt Service Funds. Otherwise, you don't need to fill in page 4.
+7. Fill out page 4 if your district use Capital Projects Funds or Debt Service Funds. Otherwise, you don't need to fill out page 4.
 
 ## Sending the budget form and making it available to the public
 
