@@ -6,4 +6,6 @@ Here is my documentation.
 --- | --- | ---
 🐦   | 👍  | 😸 
 
+[ivolopes00@gmail.com](mailto:ivolopes00@gmail.com)
+
 ![The Octacat](https://github.com/ivolopes00/software-documentation/blob/main/Professortocat_v2.png)
