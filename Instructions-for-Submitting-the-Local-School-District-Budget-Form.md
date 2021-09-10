@@ -1,6 +1,18 @@
 # Instructions for Submitting the Local School District Budget Form
 
-You can use these steps to understand how to fill in and submit your local school district budget form.
+You can use these steps to understand how to fill in properly and submit your budget form.
+
+# Table of Contents
+[Balancing your school district budgets](Balancing-your-school-district-budgets)
+
+[How to complete page 1 of the form](How-to-complete-page-1-of-the-form)
+
+[How to complete page 2 of the form](How-to-complete-page-3-and-4-of-the-form)
+
+[How to complete page 3 and 4 of the form](How-to-complete-page-3-and-4-of-the-form)
+
+[Sending the budget form and making it available to the public](Sending-the-budget-form-and-making-it-available-to-the-public)
+
 
 ## Balancing your school district budgets
 
@@ -25,9 +37,9 @@ to increase the Capital Projects Fund balance.
 
 7. Fill in page 4 if your district use Capital Projects Funds or Debt Service Funds. Otherwise, you don't need to fill in page 4.
 
-## Filing the budget form and making it available to the public
+## Sending the budget form and making it available to the public
 
-8. File a copy of the budget form by mail to the School District Auditor’s Office 
+8. Send a copy of the budget form by mail to the School District Auditor’s Office 
 at 123 Main Street, Anytown, State 00001 within 30 days after your school board formally 
 adopts this budget. 
  
