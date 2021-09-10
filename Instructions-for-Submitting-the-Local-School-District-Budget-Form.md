@@ -18,7 +18,7 @@ You can use these steps to understand how to complete properly and submit your b
 
 1. Balance your school district budgets. The “Total Revenues” need to equal the “Total Expenses".
 
-2. Fill out the columns “Prior Year” and “Current Year”. You must also fill in the Budget column.
+2. Fill out the columns “Prior Year” and “Current Year”. You must also fill out the Budget column.
 
 ## How to complete page 1 of the form
 
