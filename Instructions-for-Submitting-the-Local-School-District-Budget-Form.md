@@ -3,15 +3,15 @@
 You can use these steps to understand how to fill in properly and submit your budget form.
 
 # Table of Contents
-[Balancing your school district budgets](Balancing-your-school-district-budgets)
+[Balancing your school district budgets](##Balancing-your-school-district-budgets)
 
-[How to complete page 1 of the form](How-to-complete-page-1-of-the-form)
+[How to complete page 1 of the form](##How-to-complete-page-1-of-the-form)
 
-[How to complete page 2 of the form](How-to-complete-page-3-and-4-of-the-form)
+[How to complete page 2 of the form](##How-to-complete-page-3-and-4-of-the-form)
 
-[How to complete page 3 and 4 of the form](How-to-complete-page-3-and-4-of-the-form)
+[How to complete page 3 and 4 of the form](##How-to-complete-page-3-and-4-of-the-form)
 
-[Sending the budget form and making it available to the public](Sending-the-budget-form-and-making-it-available-to-the-public)
+[Sending the budget form and making it available to the public](##Sending-the-budget-form-and-making-it-available-to-the-public)
 
 
 ## Balancing your school district budgets
