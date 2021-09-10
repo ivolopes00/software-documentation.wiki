@@ -1,6 +1,6 @@
-# Instructions for Submitting the Local School District Budget Form
+# How to submit the Local School District Budget Form
 
-You can use these steps to understand how to complete properly and submit your budget form.
+You can use these steps to understand how to complete properly and submit your Local School Distric Budget form.
 
 # Table of Contents
 [Balancing your school district budgets](#Balancing-your-school-district-budgets)
