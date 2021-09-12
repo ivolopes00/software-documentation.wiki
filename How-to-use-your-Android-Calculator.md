@@ -1,8 +1,8 @@
 # How to use your Android Calculator
 Learn how to operate your Android Calculator and the sum function.
 ## Table of Contents
-[Getting started](#Getting-started)   
-[Summing numbers](#Summing-numbers)
+[1. Getting started](#Getting-started)   
+[2. Summing numbers](#Summing-numbers)
 ## Getting started
 1. Unlock your cell phone.
 2. Go to *Tools* folder and click on *Calculator* app.
