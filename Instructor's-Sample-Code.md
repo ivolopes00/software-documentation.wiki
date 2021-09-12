@@ -16,9 +16,6 @@ _In this section provide an example of the conceptual information you plan to pr
 
 
 
-Task topic:
-
-
 
 ## Task
 
@@ -41,10 +38,6 @@ _In this section provide information on the expected result, once the user perfo
 ### Example
 
 _In this section example on performing the steps to achieve the expected result._
-
-
-
-Reference topic:
 
 
 
